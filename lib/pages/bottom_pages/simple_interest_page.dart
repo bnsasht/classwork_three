@@ -56,10 +56,7 @@ class _SimpleInterestPageState extends State<SimpleInterestPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.amber[200],
-      appBar: AppBar(
-        title: Text("Simple Interest Operations"),
-        centerTitle: true,
-      ),
+
       body: Form(
         key: _globalKey,
         child: Padding(
@@ -71,6 +68,7 @@ class _SimpleInterestPageState extends State<SimpleInterestPage> {
                   Controller: principleController, 
                   labelText: "Enter the principle", 
                   errorText: "Please enter the principle",
+                  keyboardType: TextInputType.number,
                 ),
                 _gap,
             
@@ -78,6 +76,7 @@ class _SimpleInterestPageState extends State<SimpleInterestPage> {
                   Controller: timeController, 
                   labelText: "Enter the time", 
                   errorText: "Please enter the time",
+                  keyboardType: TextInputType.number,
                 ),
                 _gap,
             
@@ -85,6 +84,7 @@ class _SimpleInterestPageState extends State<SimpleInterestPage> {
                   Controller: rateController, 
                   labelText: "Enter the rate", 
                   errorText: "Please enter the rate",
+                  keyboardType: TextInputType.number,
                 ),
                 _gap,
             

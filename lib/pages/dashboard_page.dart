@@ -23,11 +23,18 @@ class _DashboardPageState extends State<DashboardPage> {
     const StudentDetailsPage(),
   ];
 
+   final List<String> titles = [
+    'Arithmetic Operations',
+    'Area of Circle',
+    'Simple Interest',
+    'Student Details',
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Dashboard'),
+        title: Text(titles[_selectedIndex]),
         centerTitle: true,
       ),
       body: lstBottomPage[_selectedIndex],

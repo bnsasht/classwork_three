@@ -56,10 +56,7 @@ final _globalKey = GlobalKey<FormState>();
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.blue[100],
-      appBar: AppBar(
-        title: Text('Arithmetic Operations'),
-        centerTitle: true,
-      ),
+      
       body: Form(
         key: _globalKey,
         child: Padding(
@@ -71,6 +68,7 @@ final _globalKey = GlobalKey<FormState>();
                   Controller: firstController,
                   errorText: "Please enter the first number",
                   labelText: "Enter the first number",
+                  keyboardType: TextInputType.number,
                 ),
                 _gap,
             
@@ -78,6 +76,7 @@ final _globalKey = GlobalKey<FormState>();
                   Controller: secondController,
                   errorText: "Please enter the second number",
                   labelText: "Enter the second number",
+                  keyboardType: TextInputType.number,
                 ),
             
                 MyButtonWidget(
