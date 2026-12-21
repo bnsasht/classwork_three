@@ -6,17 +6,19 @@ class MyTextformfieldWidget extends StatelessWidget {
     required this.Controller,
     required this.labelText,
     required this.errorText,
+    this.keyboardType = TextInputType.text,
   });
 
   final TextEditingController Controller;
   final String labelText;
   final String errorText;
+   final TextInputType keyboardType;
 
   @override
   Widget build(BuildContext context) {
     return TextFormField(
       controller: Controller,
-      keyboardType: TextInputType.number,
+      keyboardType: keyboardType,
       decoration: InputDecoration(
         labelText: labelText,
         border: OutlineInputBorder(),
